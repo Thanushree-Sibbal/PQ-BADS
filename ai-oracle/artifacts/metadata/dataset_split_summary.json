@@ -1,0 +1,8 @@
+{
+    "trainingSamples": 70000,
+    "validationSamples": 15000,
+    "testingSamples": 15000,
+    "trainingPercentage": 70,
+    "validationPercentage": 15,
+    "testingPercentage": 15
+}
